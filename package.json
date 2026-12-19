@@ -1,0 +1,18 @@
+{
+  "name": "airbridge",
+  "version": "1.0.0",
+  "description": "Zero-account local Wi-Fi PC + Phone ecosystem app with QR pairing",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "app": "node src/launcher.js"
+  },
+  "keywords": ["ecosystem", "qr", "clipboard", "file-transfer", "remote"],
+  "license": "MIT",
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "express": "^5.1.0",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.3"
+  }
+}

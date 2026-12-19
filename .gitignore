@@ -1,0 +1,9 @@
+node_modules/
+data/
+*.log
+*.idsig
+android/build/
+android/*.jks
+*.keystore
+Thumbs.db
+.DS_Store
