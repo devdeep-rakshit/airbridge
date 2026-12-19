@@ -17,47 +17,21 @@ AirBridge connects your Windows PC and Android phone directly over your local Wi
 
 ## Quick Install (For Other Users)
 
-### Prerequisites
-- **Windows 10/11 PC**
-- **Node.js 18+** (only required if running from source)
-- **Android phone** on the same Wi-Fi network as your PC
+### 1. Download & Run on Windows PC
+1. Download **`AirBridge.exe`** from this repository.
+2. Double-click **`AirBridge.exe`** (or run **`Start-AirBridge.bat`** / **`AirBridge-Silent.vbs`**) to start AirBridge.
+   - No Node.js or build steps required.
 
-### Option 1: Run from Source (Recommended)
+### 2. Download & Install on Android Phone
+1. Download **`AirBridge.apk`** from this repository onto your Android phone.
+2. Tap the file to install it (allow "Install unknown apps" if prompted).
+3. Open **AirBridge** on your phone.
 
-1. **Clone or download this repository**
-   ```powershell
-   git clone https://github.com/devdeep-rakshit/airbridge.git
-   cd airbridge
-   ```
-2. **Install dependencies**
-   ```powershell
-   npm install
-   ```
-3. **Start AirBridge**
-   ```powershell
-   npm start
-   ```
-   Or launch the desktop app wrapper:
-   ```powershell
-   npm run app
-   ```
-   AirBridge runs on port `47821` by default (override with the `PORT` environment variable).
-
-### Option 2: Windows Launcher
-If you have the prebuilt `AirBridge.exe` in the folder, double-click **`Start-AirBridge.bat`** (or **`AirBridge-Silent.vbs`** to start without a console window).
-
-### Option 3: Optional Virtual Webcam Setup (Windows)
+### 3. Optional: Virtual Webcam Setup (Windows)
 To use your phone as a webcam in apps like Zoom, Teams, or OBS:
 1. Open `native/virtualcam/`
 2. Right-click **`InstallAirBridgeWebcam.bat`** and **Run as administrator**.
 3. To remove it later, run **`UninstallAirBridgeWebcam.bat`** as administrator.
-
-### Android App Setup
-- **Install from APK**: Build the APK using the included script:
-  ```powershell
-  .\android\build-apk.ps1
-  ```
-  Then install the generated `AirBridge.apk` on your Android phone (or open the mobile web UI URL shown on your PC dashboard directly in your phone browser).
 
 ## How to Pair
 1. Make sure your PC and phone are connected to the **same Wi-Fi network**.
